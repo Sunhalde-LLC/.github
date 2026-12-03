@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Sunhalde Logo">
+  <defs>
+    <clipPath id="emblem-clip">
+      <rect x="32" y="32" width="448" height="448" rx="104" />
+    </clipPath>
+    <radialGradient id="sun-glow" cx="64%" cy="36%" r="52%">
+      <stop offset="0%" stop-color="#E09B42" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FAF8F4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#emblem-clip)">
+    <!-- Warm Daylight Limestone Canvas -->
+    <rect x="32" y="32" width="448" height="448" rx="104" fill="#FAF8F4" />
+    <rect x="32" y="32" width="448" height="448" fill="url(#sun-glow)" />
+
+    <!-- Morning Ochre Sun -->
+    <circle cx="328" cy="186" r="88" fill="#C87A28" />
+
+    <!-- Distant Alpine Pine Counter-Ridge -->
+    <path d="M 480 264 C 368 272, 268 316, 136 392 L 480 480 Z" fill="#3D5245" opacity="0.20" />
+
+    <!-- Primary South-Facing Slope (Sonnhalde) -->
+    <path d="M 32 238 C 168 238, 296 314, 480 392 L 480 480 L 32 480 Z" fill="#1C2024" />
+
+    <!-- Topographic Terrace Contours -->
+    <path d="M 32 326 C 172 326, 300 392, 480 454" fill="none" stroke="#FAF8F4" stroke-width="14" stroke-linecap="round" opacity="0.9" />
+    <path d="M 32 404 C 154 404, 268 446, 392 480" fill="none" stroke="#FAF8F4" stroke-width="10" stroke-linecap="round" opacity="0.45" />
+  </g>
+  <!-- Subtle Hairline Frame -->
+  <rect x="36" y="36" width="440" height="440" rx="100" fill="none" stroke="#E2DDD3" stroke-width="8" />
+</svg>
