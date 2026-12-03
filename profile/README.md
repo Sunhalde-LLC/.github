@@ -14,9 +14,9 @@ The name comes from the Alpine and Southern German place-name *Sonnhalde* (*Sonn
 
 ### Principles
 
-- **Craft over hype** — Fast, reliable, understandable software that respects your time, hardware, and attention.
-- **Shared purpose** — Tools shaped around genuine utility and long-term partnership rather than lock-in.
-- **Built to last** — Independent stewardship free from short-term churn, allowing work to mature at a human pace.
+- **Performance & Craft** — Fast, local-first software that respects your hardware and attention—with zero dark patterns, and genuine care for visual polish and tactile delight where it counts.
+- **Honest Economics** — Customer-funded by useful tools priced fairly, never by brokering user data or stuffing ads into products. Plain terms, clean data export, and no lock-in.
+- **Long-Term Stewardship** — Self-directed and built to endure rather than chase hype cycles, with honest lifecycles, clean portability, and clear handoffs.
 
 ---
 
