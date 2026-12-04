@@ -1,10 +1,8 @@
-<p>
-  <picture>
-    <img style="float:left;margin-right:10px" src="../assets/sunhalde-logo-animated.svg" alt="Sunhalde mark" width="64" height="64" />
-  </picture>
-</p>
-
 # Sunhalde
+
+<picture>
+  <img style="float:right" src="../assets/sunhalde-logo-animated.svg" alt="Sunhalde mark" height="384" width="384" />
+</picture>
 
 **Enduring software and independent ventures, built on warm ground.**
 
