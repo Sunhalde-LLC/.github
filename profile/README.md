@@ -1,5 +1,9 @@
 <p align="left">
-  <img src="../assets/sunhalde-logo-mark.svg" alt="Sunhalde mark" width="64" height="64" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/sunhalde-logo-twilight.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="../assets/sunhalde-logo-morning.svg" />
+    <img src="../assets/sunhalde-logo-morning.svg" alt="Sunhalde mark" width="64" height="64" />
+  </picture>
 </p>
 
 # Sunhalde
@@ -23,7 +27,7 @@ The name comes from the Alpine and Southern German place-name *Sonnhalde* (*Sonn
 ### Links
 
 - Website: [sunhalde.com](https://sunhalde.com)
-- Contact: [hello@sunhalde.com](mailto:hello@sunhalde.com)
+- Contact: [sunhalde.com/contact](https://sunhalde.com/contact)
 - Security: See [SECURITY.md](../SECURITY.md)
 
 <sub>© 2026 Sunhalde LLC. All rights reserved.</sub>
