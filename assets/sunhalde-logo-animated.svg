@@ -1,0 +1,442 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Sunhalde Logo">
+  <style>
+    :root {
+      color-scheme: light dark;
+      background: transparent;
+    }
+    .anim {
+      animation-duration: 120s;
+      animation-timing-function: linear;
+      animation-fill-mode: forwards;
+    }
+    .k-sky0 { animation-name: sky0; }
+    .k-sky1 { animation-name: sky1; }
+    .k-sky2 { animation-name: sky2; }
+    .k-sky3 { animation-name: sky3; }
+    .k-halo0 { animation-name: halo0; }
+    .k-halo1 { animation-name: halo1; }
+    .k-sun0 { animation-name: sun0; }
+    .k-sun1 { animation-name: sun1; }
+    .k-sun-move { animation-name: sunMove; }
+    .k-sun-op { animation-name: sunOp; }
+    .k-peak-s { animation-name: peakS; }
+    .k-peak-l { animation-name: peakL; }
+    .k-mid0 { animation-name: mid0; }
+    .k-mid1 { animation-name: mid1; }
+    .k-mid-rim { animation-name: midRim; }
+    .k-fg0 { animation-name: fg0; }
+    .k-fg1 { animation-name: fg1; }
+    .k-crest0 { animation-name: crest0; }
+    .k-crest1 { animation-name: crest1; }
+    .k-crest2 { animation-name: crest2; }
+    .k-star0 { animation-name: star0; }
+    .k-star1 { animation-name: star1; }
+    .k-star2 { animation-name: star2; }
+    .k-star3 { animation-name: star3; }
+
+    .emblem-rim {
+      stroke: #1C2024;
+      stroke-opacity: 0.08;
+    }
+    @media (prefers-color-scheme: dark) {
+      .emblem-rim {
+        stroke: #FFFFFF;
+        stroke-opacity: 0.14;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .anim {
+        animation-delay: -36s;
+        animation-play-state: paused;
+      }
+    }
+    @keyframes sky0 {
+      0% { stop-color: #022152; }
+      1.67% { stop-color: #03265b; }
+      3.33% { stop-color: #042f68; }
+      5% { stop-color: #05336e; }
+      6.25% { stop-color: #05336e; }
+      7.5% { stop-color: #063773; }
+      10% { stop-color: #094282; }
+      15% { stop-color: #0d4c92; }
+      25% { stop-color: #1156a0; }
+      37.5% { stop-color: #1760ac; }
+      62.5% { stop-color: #2777c2; }
+      100% { stop-color: #3082ce; }
+    }
+    @keyframes sky1 {
+      0% { stop-color: #062456; }
+      1.67% { stop-color: #261d53; }
+      3.33% { stop-color: #502e59; }
+      5% { stop-color: #5e355d; }
+      6.25% { stop-color: #5e365d; }
+      7.5% { stop-color: #603f66; }
+      10% { stop-color: #65577f; }
+      15% { stop-color: #6b6c96; }
+      25% { stop-color: #717da9; }
+      37.5% { stop-color: #748ab9; }
+      62.5% { stop-color: #729dce; }
+      100% { stop-color: #71a6da; }
+    }
+    @keyframes sky2 {
+      0% { stop-color: #1d1b44; }
+      1.67% { stop-color: #693541; }
+      3.33% { stop-color: #ab5a44; }
+      5% { stop-color: #c16646; }
+      6.25% { stop-color: #c26746; }
+      7.5% { stop-color: #c36e4e; }
+      10% { stop-color: #c98364; }
+      15% { stop-color: #cf9778; }
+      25% { stop-color: #d5a889; }
+      37.5% { stop-color: #d9b69a; }
+      62.5% { stop-color: #d6c9bd; }
+      100% { stop-color: #d5d3cd; }
+    }
+    @keyframes sky3 {
+      0% { stop-color: #2a1c3a; }
+      1.67% { stop-color: #7a3d35; }
+      3.33% { stop-color: #c26639; }
+      5% { stop-color: #da743b; }
+      6.25% { stop-color: #db743b; }
+      7.5% { stop-color: #dd7a40; }
+      10% { stop-color: #e28d4f; }
+      15% { stop-color: #e79f5d; }
+      25% { stop-color: #ebae69; }
+      37.5% { stop-color: #edbb7a; }
+      62.5% { stop-color: #eccfa8; }
+      100% { stop-color: #ecdabd; }
+    }
+    @keyframes halo0 {
+      0% { stop-color: #e5692c; stop-opacity: 0.200; }
+      1.67% { stop-color: #e5692c; stop-opacity: 0.271; }
+      3.33% { stop-color: #e5692c; stop-opacity: 0.430; }
+      5% { stop-color: #e96824; stop-opacity: 0.556; }
+      6.25% { stop-color: #ed6a1c; stop-opacity: 0.605; }
+      7.5% { stop-color: #ef7e1e; stop-opacity: 0.620; }
+      10% { stop-color: #f09d2f; stop-opacity: 0.620; }
+      15% { stop-color: #f0af4f; stop-opacity: 0.620; }
+      25% { stop-color: #f0bd6a; stop-opacity: 0.620; }
+      37.5% { stop-color: #f0c781; stop-opacity: 0.611; }
+      62.5% { stop-color: #f0d29a; stop-opacity: 0.558; }
+      100% { stop-color: #f0d7a9; stop-opacity: 0.527; }
+    }
+    @keyframes halo1 {
+      0% { stop-color: #e5692c; stop-opacity: 0; }
+      1.67% { stop-color: #e5692c; stop-opacity: 0; }
+      3.33% { stop-color: #e5692c; stop-opacity: 0; }
+      5% { stop-color: #e96824; stop-opacity: 0; }
+      6.25% { stop-color: #ed6a1c; stop-opacity: 0; }
+      7.5% { stop-color: #ef7e1e; stop-opacity: 0; }
+      10% { stop-color: #f09d2f; stop-opacity: 0; }
+      15% { stop-color: #f0af4f; stop-opacity: 0; }
+      25% { stop-color: #f0bd6a; stop-opacity: 0; }
+      37.5% { stop-color: #f0c781; stop-opacity: 0; }
+      62.5% { stop-color: #f0d29a; stop-opacity: 0; }
+      100% { stop-color: #f0d7a9; stop-opacity: 0; }
+    }
+    @keyframes sun0 {
+      0% { stop-color: #fc9d7f; }
+      1.67% { stop-color: #fc9d7f; }
+      3.33% { stop-color: #fc9d7f; }
+      5% { stop-color: #fc9c7f; }
+      6.25% { stop-color: #fc9d7f; }
+      7.5% { stop-color: #fcaa7f; }
+      10% { stop-color: #fcbd87; }
+      15% { stop-color: #fccb92; }
+      25% { stop-color: #fcd49f; }
+      37.5% { stop-color: #fcdcab; }
+      62.5% { stop-color: #fce4bc; }
+      100% { stop-color: #fce9c6; }
+    }
+    @keyframes sun1 {
+      0% { stop-color: #f77a42; }
+      1.67% { stop-color: #f77a42; }
+      3.33% { stop-color: #f77a42; }
+      5% { stop-color: #f77a42; }
+      6.25% { stop-color: #f77b42; }
+      7.5% { stop-color: #f78e42; }
+      10% { stop-color: #f7a74c; }
+      15% { stop-color: #f7b964; }
+      25% { stop-color: #f7c57a; }
+      37.5% { stop-color: #f7cf8e; }
+      62.5% { stop-color: #f7d9a5; }
+      100% { stop-color: #f7dfb3; }
+    }
+    @keyframes sunMove {
+      0% { transform: translateY(-0.0px); }
+      1.67% { transform: translateY(-21.7px); }
+      3.33% { transform: translateY(-39.9px); }
+      5% { transform: translateY(-54.7px); }
+      6.25% { transform: translateY(-63.8px); }
+      7.5% { transform: translateY(-71.3px); }
+      10% { transform: translateY(-82.2px); }
+      15% { transform: translateY(-92.0px); }
+      25% { transform: translateY(-102.5px); }
+      37.5% { transform: translateY(-114.9px); }
+      62.5% { transform: translateY(-136.2px); }
+      100% { transform: translateY(-155.6px); }
+    }
+    @keyframes sunOp {
+      0% { opacity: 0.000; }
+      1.67% { opacity: 0.000; }
+      3.33% { opacity: 0.000; }
+      5% { opacity: 0.000; }
+      6.25% { opacity: 0.407; }
+      7.5% { opacity: 1.000; }
+      10% { opacity: 1.000; }
+      15% { opacity: 1.000; }
+      25% { opacity: 1.000; }
+      37.5% { opacity: 1.000; }
+      62.5% { opacity: 1.000; }
+      100% { opacity: 1.000; }
+    }
+    @keyframes peakS {
+      0% { fill: #05244e; }
+      1.67% { fill: #12214f; }
+      3.33% { fill: #2a2654; }
+      5% { fill: #352c59; }
+      6.25% { fill: #352c59; }
+      7.5% { fill: #36315d; }
+      10% { fill: #3d436c; }
+      15% { fill: #45537a; }
+      25% { fill: #4c6087; }
+      37.5% { fill: #516b93; }
+      62.5% { fill: #5a7da6; }
+      100% { fill: #5f86b0; }
+    }
+    @keyframes peakL {
+      0% { fill: #08214a; }
+      1.67% { fill: #231d49; }
+      3.33% { fill: #4d3253; }
+      5% { fill: #5c3b59; }
+      6.25% { fill: #603d59; }
+      7.5% { fill: #6f485c; }
+      10% { fill: #705868; }
+      15% { fill: #756775; }
+      25% { fill: #7c7582; }
+      37.5% { fill: #82828f; }
+      62.5% { fill: #8c96a9; }
+      100% { fill: #90a0b6; }
+    }
+    @keyframes mid0 {
+      0% { stop-color: #001d12; }
+      1.67% { stop-color: #011f0f; }
+      3.33% { stop-color: #102605; }
+      5% { stop-color: #182a06; }
+      6.25% { stop-color: #282f06; }
+      7.5% { stop-color: #4c4507; }
+      10% { stop-color: #4c560a; }
+      15% { stop-color: #4e6310; }
+      25% { stop-color: #526f17; }
+      37.5% { stop-color: #577c1f; }
+      62.5% { stop-color: #5f8e2e; }
+      100% { stop-color: #619637; }
+    }
+    @keyframes mid1 {
+      0% { stop-color: #00190f; }
+      1.67% { stop-color: #001c10; }
+      3.33% { stop-color: #012111; }
+      5% { stop-color: #012312; }
+      6.25% { stop-color: #062003; }
+      7.5% { stop-color: #313304; }
+      10% { stop-color: #364206; }
+      15% { stop-color: #384d0a; }
+      25% { stop-color: #3a570f; }
+      37.5% { stop-color: #3e6114; }
+      62.5% { stop-color: #44701f; }
+      100% { stop-color: #457625; }
+    }
+    @keyframes midRim {
+      0% { fill: #02220f; opacity: 0.320; }
+      1.67% { fill: #142505; opacity: 0.320; }
+      3.33% { fill: #40380a; opacity: 0.378; }
+      5% { fill: #4c3f0c; opacity: 0.583; }
+      6.25% { fill: #60450d; opacity: 0.723; }
+      7.5% { fill: #95650e; opacity: 0.818; }
+      10% { fill: #957b14; opacity: 0.880; }
+      15% { fill: #998d1d; opacity: 0.880; }
+      25% { fill: #a19e28; opacity: 0.880; }
+      37.5% { fill: #abb036; opacity: 0.880; }
+      62.5% { fill: #baca4b; opacity: 0.880; }
+      100% { fill: #bed355; opacity: 0.880; }
+    }
+    @keyframes fg0 {
+      0% { stop-color: #000f0e; }
+      1.67% { stop-color: #00110f; }
+      3.33% { stop-color: #001512; }
+      5% { stop-color: #001713; }
+      6.25% { stop-color: #001610; }
+      7.5% { stop-color: #011804; }
+      10% { stop-color: #022106; }
+      15% { stop-color: #03290b; }
+      25% { stop-color: #033010; }
+      37.5% { stop-color: #043614; }
+      62.5% { stop-color: #06401c; }
+      100% { stop-color: #074420; }
+    }
+    @keyframes fg1 {
+      0% { stop-color: #000b09; }
+      1.67% { stop-color: #000d0b; }
+      3.33% { stop-color: #00100d; }
+      5% { stop-color: #00110e; }
+      6.25% { stop-color: #00110e; }
+      7.5% { stop-color: #00120e; }
+      10% { stop-color: #001610; }
+      15% { stop-color: #001a13; }
+      25% { stop-color: #001d15; }
+      37.5% { stop-color: #002017; }
+      62.5% { stop-color: #00271a; }
+      100% { stop-color: #002a1c; }
+    }
+    @keyframes crest0 {
+      0% { stop-color: #02210f; }
+      1.67% { stop-color: #132505; }
+      3.33% { stop-color: #3e3709; }
+      5% { stop-color: #493e0c; }
+      6.25% { stop-color: #5b430c; }
+      7.5% { stop-color: #8a5f0d; }
+      10% { stop-color: #897212; }
+      15% { stop-color: #8c831a; }
+      25% { stop-color: #949325; }
+      37.5% { stop-color: #9da431; }
+      62.5% { stop-color: #abbc45; }
+      100% { stop-color: #afc54e; }
+    }
+    @keyframes crest1 {
+      0% { stop-color: #02220f; }
+      1.67% { stop-color: #172606; }
+      3.33% { stop-color: #453b0a; }
+      5% { stop-color: #52420d; }
+      6.25% { stop-color: #6a4a0d; }
+      7.5% { stop-color: #a8710f; }
+      10% { stop-color: #aa8a15; }
+      15% { stop-color: #af9e20; }
+      25% { stop-color: #b8b22e; }
+      37.5% { stop-color: #c4c63e; }
+      62.5% { stop-color: #d3e154; }
+      100% { stop-color: #d5e95f; }
+    }
+    @keyframes crest2 {
+      0% { stop-color: #02200e; }
+      1.67% { stop-color: #0f2305; }
+      3.33% { stop-color: #373408; }
+      5% { stop-color: #423a0a; }
+      6.25% { stop-color: #513e0b; }
+      7.5% { stop-color: #79560c; }
+      10% { stop-color: #786710; }
+      15% { stop-color: #7b7618; }
+      25% { stop-color: #828420; }
+      37.5% { stop-color: #8a932a; }
+      62.5% { stop-color: #97a93d; }
+      100% { stop-color: #9ab246; }
+    }
+    @keyframes star0 {
+      0% { opacity: 0.940; }
+      1.67% { opacity: 0.940; }
+      3.33% { opacity: 0.615; }
+      5% { opacity: 0.000; }
+      6.25% { opacity: 0.000; }
+      7.5% { opacity: 0.000; }
+      10% { opacity: 0.000; }
+      15% { opacity: 0.000; }
+      25% { opacity: 0.000; }
+      37.5% { opacity: 0.000; }
+      62.5% { opacity: 0.000; }
+      100% { opacity: 0.000; }
+    }
+    @keyframes star1 {
+      0% { opacity: 0.840; }
+      1.67% { opacity: 0.840; }
+      3.33% { opacity: 0.000; }
+      5% { opacity: 0.000; }
+      6.25% { opacity: 0.000; }
+      7.5% { opacity: 0.000; }
+      10% { opacity: 0.000; }
+      15% { opacity: 0.000; }
+      25% { opacity: 0.000; }
+      37.5% { opacity: 0.000; }
+      62.5% { opacity: 0.000; }
+      100% { opacity: 0.000; }
+    }
+    @keyframes star2 {
+      0% { opacity: 0.740; }
+      1.67% { opacity: 0.598; }
+      3.33% { opacity: 0.000; }
+      5% { opacity: 0.000; }
+      6.25% { opacity: 0.000; }
+      7.5% { opacity: 0.000; }
+      10% { opacity: 0.000; }
+      15% { opacity: 0.000; }
+      25% { opacity: 0.000; }
+      37.5% { opacity: 0.000; }
+      62.5% { opacity: 0.000; }
+      100% { opacity: 0.000; }
+    }
+    @keyframes star3 {
+      0% { opacity: 0.680; }
+      1.67% { opacity: 0.041; }
+      3.33% { opacity: 0.000; }
+      5% { opacity: 0.000; }
+      6.25% { opacity: 0.000; }
+      7.5% { opacity: 0.000; }
+      10% { opacity: 0.000; }
+      15% { opacity: 0.000; }
+      25% { opacity: 0.000; }
+      37.5% { opacity: 0.000; }
+      62.5% { opacity: 0.000; }
+      100% { opacity: 0.000; }
+    }
+  </style>
+  <defs>
+    <clipPath id="emblem-clip">
+      <rect x="24" y="24" width="464" height="464" rx="112" />
+    </clipPath>
+    <linearGradient id="sky-g" x1="0" y1="0" x2="0" y2="0.62">
+      <stop class="anim k-sky0" offset="0%" stop-color="#022152" />
+      <stop class="anim k-sky1" offset="40%" stop-color="#062456" />
+      <stop class="anim k-sky2" offset="76%" stop-color="#1d1b44" />
+      <stop class="anim k-sky3" offset="100%" stop-color="#2a1c3a" />
+    </linearGradient>
+    <radialGradient id="halo-g" cx="50%" cy="50%" r="50%">
+      <stop class="anim k-halo0" offset="0%" stop-color="#e5692c" stop-opacity="0.200" />
+      <stop class="anim k-halo1" offset="100%" stop-color="#e5692c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sun-g" x1="0" y1="0" x2="0" y2="1">
+      <stop class="anim k-sun0" offset="0%" stop-color="#fc9d7f" />
+      <stop class="anim k-sun1" offset="100%" stop-color="#f77a42" />
+    </linearGradient>
+    <linearGradient id="mid-g" x1="0" y1="0" x2="0" y2="1">
+      <stop class="anim k-mid0" offset="0%" stop-color="#001d12" />
+      <stop class="anim k-mid1" offset="100%" stop-color="#00190f" />
+    </linearGradient>
+    <linearGradient id="fg-g" x1="0" y1="0" x2="0" y2="1">
+      <stop class="anim k-fg0" offset="0%" stop-color="#000f0e" />
+      <stop class="anim k-fg1" offset="100%" stop-color="#000b09" />
+    </linearGradient>
+    <linearGradient id="crest-g" x1="0" y1="0" x2="1" y2="0">
+      <stop class="anim k-crest0" offset="0%" stop-color="#02210f" />
+      <stop class="anim k-crest1" offset="52%" stop-color="#02220f" />
+      <stop class="anim k-crest2" offset="100%" stop-color="#02200e" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#emblem-clip)">
+    <rect x="0" y="0" width="512" height="512" fill="url(#sky-g)" />
+    <g fill="#F8E6BD">
+      <circle class="anim k-star0" cx="104" cy="96" r="4.6" opacity="0.940" />
+      <circle class="anim k-star1" cx="144" cy="134" r="3.4" opacity="0.840" />
+      <circle class="anim k-star2" cx="174" cy="78" r="2.4" opacity="0.740" />
+      <circle class="anim k-star3" cx="220" cy="116" r="2.8" opacity="0.680" />
+    </g>
+    <g class="anim k-sun-move">
+      <circle cx="326" cy="366" r="184" fill="url(#halo-g)" />
+      <circle class="anim k-sun-op" cx="326" cy="366" r="74" fill="url(#sun-g)" opacity="0.000" />
+    </g>
+    <path class="anim k-peak-s" d="M 0 318 L 96 254 Q 112 243 128 249 L 188 190 Q 200 179 212 190 L 310 278 Q 326 291 344 281 L 378 261 Q 392 253 406 260 L 512 310 L 512 512 L 0 512 Z" fill="#05244e" />
+    <path class="anim k-peak-l" d="M 200 184 Q 206 184 212 190 L 310 278 Q 326 291 344 281 L 378 261 Q 392 253 406 260 L 512 310 L 512 512 L 296 512 L 228 294 L 240 282 L 214 260 Z" fill="#08214a" />
+    <path d="M 0 312 C 118 300, 224 334, 344 384 L 344 512 L 0 512 Z" fill="url(#mid-g)" />
+    <path class="anim k-mid-rim" d="M 0 312 C 118 300, 224 334, 344 384 C 224 342, 118 309, 0 319 Z" fill="#02220f" opacity="0.320" />
+    <path d="M 0 412 C 156 408, 280 356, 512 318 L 512 512 L 0 512 Z" fill="url(#fg-g)" />
+    <path d="M 0 412 C 156 408, 280 356, 512 318 L 512 332 C 282 368, 158 416, 0 417 Z" fill="url(#crest-g)" />
+  </g>
+  <rect class="emblem-rim" x="26" y="26" width="460" height="460" rx="110" fill="none" stroke-width="4" />
+</svg>
