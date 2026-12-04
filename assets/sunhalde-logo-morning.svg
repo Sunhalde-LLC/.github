@@ -3,61 +3,45 @@
     <clipPath id="emblem-clip">
       <rect x="24" y="24" width="464" height="464" rx="112" />
     </clipPath>
-    <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="0.62">
-      <stop offset="0%" stop-color="#4A8AD0" />
-      <stop offset="40%" stop-color="#97BBE0" />
-      <stop offset="76%" stop-color="#F6DEC0" />
-      <stop offset="100%" stop-color="#FFE8C8" />
+    <linearGradient id="sky-g" x1="0" y1="0" x2="0" y2="0.62">
+      <stop offset="0%" stop-color="#3082ce" />
+      <stop offset="40%" stop-color="#71a6da" />
+      <stop offset="76%" stop-color="#d5d3cd" />
+      <stop offset="100%" stop-color="#ecdabd" />
     </linearGradient>
-    <radialGradient id="sun-halo" cx="326" cy="244" r="168" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF5D8" stop-opacity="0.58" />
-      <stop offset="100%" stop-color="#FFF5D8" stop-opacity="0" />
+    <radialGradient id="halo-g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0d7a9" stop-opacity="0.527" />
+      <stop offset="100%" stop-color="#f0d7a9" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="sun-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFD75C" />
-      <stop offset="100%" stop-color="#F3A02E" />
+    <linearGradient id="sun-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fce9c6" />
+      <stop offset="100%" stop-color="#f7dfb3" />
     </linearGradient>
-    <linearGradient id="mid-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#7CA750" />
-      <stop offset="100%" stop-color="#567E36" />
+    <linearGradient id="mid-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#619637" />
+      <stop offset="100%" stop-color="#457625" />
     </linearGradient>
-    <linearGradient id="fg-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#284F37" />
-      <stop offset="100%" stop-color="#1A3725" />
+    <linearGradient id="fg-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#074420" />
+      <stop offset="100%" stop-color="#002a1c" />
     </linearGradient>
-    <linearGradient id="crest-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#C2BE56" />
-      <stop offset="52%" stop-color="#DFC962" />
-      <stop offset="100%" stop-color="#9CB34B" />
+    <linearGradient id="crest-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#afc54e" />
+      <stop offset="52%" stop-color="#d5e95f" />
+      <stop offset="100%" stop-color="#9ab246" />
     </linearGradient>
   </defs>
   <g clip-path="url(#emblem-clip)">
-    <!-- Sky & Solar Halo -->
-    <rect x="0" y="0" width="512" height="512" fill="url(#sky-grad)" />
-    <rect x="0" y="0" width="512" height="512" fill="url(#sun-halo)" />
+    <rect x="0" y="0" width="512" height="512" fill="url(#sky-g)" />
 
-    <!-- Subtle Twilight Stars -->
-    <g fill="#F8E6BD" opacity="0">
-      <circle cx="104" cy="96" r="4.6" opacity="0.92" />
-      <circle cx="144" cy="134" r="3.4" opacity="0.82" />
-      <circle cx="174" cy="78" r="2.4" opacity="0.72" />
-      <circle cx="220" cy="116" r="2.8" opacity="0.68" />
-    </g>
-
-    <!-- Warm Circular Sun Nestled in Mountain Saddle -->
-    <circle cx="326" cy="244" r="74" fill="url(#sun-grad)" />
-
-    <!-- Distant Faceted Alpine Peak -->
-    <path d="M 0 318 L 96 254 Q 112 243 128 249 L 188 190 Q 200 179 212 190 L 310 278 Q 326 291 344 281 L 378 261 Q 392 253 406 260 L 512 310 L 512 512 L 0 512 Z" fill="#58789A" />
-    <path d="M 200 184 Q 206 184 212 190 L 310 278 Q 326 291 344 281 L 378 261 Q 392 253 406 260 L 512 310 L 512 512 L 296 512 L 228 294 L 240 282 L 214 260 Z" fill="#7393B5" />
-
-    <!-- Midground Sunlit Meadow / Misty Ridge -->
-    <path d="M 0 312 C 118 300, 224 334, 344 384 L 344 512 L 0 512 Z" fill="url(#mid-grad)" />
-    <path d="M 0 312 C 118 300, 224 334, 344 384 C 224 342, 118 309, 0 319 Z" fill="#B9CC5E" opacity="0.85" />
-
-    <!-- Foreground South-Facing Alpine Slope (Sonnhalde) & Sunlit Crest Rim -->
-    <path d="M 0 412 C 156 408, 280 356, 512 318 L 512 512 L 0 512 Z" fill="url(#fg-grad)" />
-    <path d="M 0 412 C 156 408, 280 356, 512 318 L 512 332 C 282 368, 158 416, 0 417 Z" fill="url(#crest-grad)" />
+    <circle cx="326" cy="210.4" r="184" fill="url(#halo-g)" />
+    <circle cx="326" cy="210.4" r="74" fill="url(#sun-g)" opacity="1.000" />
+    <path d="M 0 318 L 96 254 Q 112 243 128 249 L 188 190 Q 200 179 212 190 L 310 278 Q 326 291 344 281 L 378 261 Q 392 253 406 260 L 512 310 L 512 512 L 0 512 Z" fill="#5f86b0" />
+    <path d="M 200 184 Q 206 184 212 190 L 310 278 Q 326 291 344 281 L 378 261 Q 392 253 406 260 L 512 310 L 512 512 L 296 512 L 228 294 L 240 282 L 214 260 Z" fill="#90a0b6" />
+    <path d="M 0 312 C 118 300, 224 334, 344 384 L 344 512 L 0 512 Z" fill="url(#mid-g)" />
+    <path d="M 0 312 C 118 300, 224 334, 344 384 C 224 342, 118 309, 0 319 Z" fill="#bed355" opacity="0.880" />
+    <path d="M 0 412 C 156 408, 280 356, 512 318 L 512 512 L 0 512 Z" fill="url(#fg-g)" />
+    <path d="M 0 412 C 156 408, 280 356, 512 318 L 512 332 C 282 368, 158 416, 0 417 Z" fill="url(#crest-g)" />
   </g>
   <rect x="26" y="26" width="460" height="460" rx="110" fill="none" stroke="#1C2024" stroke-opacity="0.08" stroke-width="4" />
 </svg>
