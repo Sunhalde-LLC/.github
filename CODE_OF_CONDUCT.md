@@ -34,7 +34,7 @@ This Code of Conduct applies within all Sunhalde LLC community spaces, and also 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the maintainers at [hello@sunhalde.com](mailto:hello@sunhalde.com). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the maintainers via [sunhalde.com/contact](https://sunhalde.com/contact). All complaints will be reviewed and investigated promptly and fairly.
 
 ## Attribution
 

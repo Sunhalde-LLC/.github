@@ -7,7 +7,7 @@ Sunhalde LLC takes the security of our software and services seriously. If you d
 ### How to Report
 
 1. **GitHub Private Vulnerability Reporting (Preferred):** If enabled on the affected repository, use the **Security → Advisories → Report a vulnerability** workflow on GitHub.
-2. **Email:** Send details to [hello@sunhalde.com](mailto:hello@sunhalde.com) with the subject line `[Security] <repository or product name>`.
+2. **Contact Form:** Submit details via [sunhalde.com/contact](https://sunhalde.com/contact) with the subject `[Security] <repository or product name>`.
 
 Please include:
 - A clear description of the vulnerability and its potential impact.
