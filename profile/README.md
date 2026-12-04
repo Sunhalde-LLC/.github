@@ -1,8 +1,7 @@
-<p align="left">
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../assets/sunhalde-logo-twilight.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="../assets/sunhalde-logo-morning.svg" />
-    <img src="../assets/sunhalde-logo-morning.svg" alt="Sunhalde mark" width="64" height="64" />
+    <img style="float:left;margin-right:10px" src="../assets/sunhalde-logo-morning.svg" alt="Sunhalde mark" width="64" height="64" />
   </picture>
 </p>
 
